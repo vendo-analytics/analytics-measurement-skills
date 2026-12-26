@@ -248,3 +248,7 @@ Maintainer tasks and improvements live in [To Do](To%20Do/README.md), outside in
 Inspired by [Matt Pocock's skills](https://github.com/mattpocock/skills) for focused workflows and setup interviews, and [AI-GTM-QA](https://github.com/Growth-Analytics-Marketing/AI-GTM-QA) for verification from actions through destination evidence. This repository uses generalized workflows; it does not bundle their runtimes or destination-specific integrations.
 
 [MIT](LICENSE) © 2026 Vendo.
+
+## More from Vendo
+
+Maintained by [Vendo](https://vendodata.com). Browse the full [Vendo Skill Library](https://vendodata.com/skills) and [Vendo Open Source hub](https://vendodata.com/open-source).
